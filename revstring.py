@@ -1,3 +1,5 @@
+#Given a string s, reverse the string.
+
 class Solution:
     def reverseString(self, s: str) -> str:
         s = list(s)
