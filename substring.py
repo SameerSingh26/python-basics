@@ -9,4 +9,3 @@ def binarysubstring(self, s):
                 if s[j] == '1':
                     count += 1
     return count
-
