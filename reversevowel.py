@@ -10,7 +10,7 @@ def reverse_vowels(s):
     while left < right:
         if s[left] not in vowels:
             left += 1
-        if s[right] not in vowels:
+        elif s[right] not in vowels:
             right -= 1
         else:
             s[left], s[right] = s[right], s[left]
