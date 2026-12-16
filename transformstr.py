@@ -2,3 +2,13 @@
 
 #Examples:Input: s = "Hello" Output: Svoo
 
+def transformstring(self, s: str) -> str:
+    result = ""
+    for char in s:
+        if char.islower():
+            result += chr(ord('z') - (ord(char) - ord('a')))
+        else:
+            result += chr(ord('Z') - (ord(char) - ord('A')))
+
+
+    return result
