@@ -4,7 +4,7 @@
 #Output: true
 
 def isDivisibleBy4(self, s: str) -> bool:
-    if len(s) == 1:
-		    return int(s) % 4 == 0
+    if len(s) < 2:
+        return int(s) % 4 == 0
     last_two = int(s[-2:])
     return last_two % 4 == 0
