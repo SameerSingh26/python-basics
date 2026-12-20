@@ -6,7 +6,7 @@
 class Solution:
     def findnumbers(self , n, d):
         result = []
-        for i in range(na+1):
+        for i in range(n+1):
             if str(d) in str(i):
                 result.append(i)
         return result
